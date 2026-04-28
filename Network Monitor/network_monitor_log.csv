@@ -1,0 +1,4 @@
+timestamp,host,status,latency_ms
+2026-04-28T01:24:50,8.8.8.8,UP,23.0
+2026-04-28T01:24:50,google.com,UP,24.0
+2026-04-28T01:24:50,192.168.1.1,DOWN,
